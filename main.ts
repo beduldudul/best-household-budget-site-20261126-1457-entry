@@ -11,6 +11,11 @@
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// Screenshots are handed in in file-name order: 1-dashboard.jpg is the
+// cover, then the Transactions and Budgets pages, then the phone dashboard.
+// The run is deterministic: the same app/ and screenshots/ always produce
+// the same dossier.json bytes.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
